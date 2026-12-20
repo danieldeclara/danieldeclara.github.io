@@ -101,6 +101,57 @@ main>section:after{box-shadow:0 20px 55px #0004}
  #sobre{margin-top:70px}
 }
 @media(prefers-reduced-motion:reduce){i{display:none}body:before{opacity:.12}}
+
+/* Estilo inspirado en piezas de construcción: blanco, modular y amable */
+:root{color-scheme:light;--ink:#17243a;--muted:#66758a;--line:#dce4ef;--blue:#2864e8;--cyan:#69aaff}
+html,body{background:#fff;color:var(--ink)}
+body{font-family:ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif}
+body:before{opacity:.42;background-image:linear-gradient(#dbe5f333 1px,transparent 1px),linear-gradient(90deg,#dbe5f333 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+nav{background:#ffffffdf;border-bottom:1px solid #e8edf5;color:#17243a;backdrop-filter:blur(16px)}
+nav a{color:#33445c}strong span,em{color:#2864e8}
+.social{border:1px solid #cbd7e8;border-radius:999px;background:#fff;box-shadow:0 3px 0 #e3eaf4}
+header{background:radial-gradient(ellipse at 50% 48%,#fff 30%,#f7faff 76%,#edf3fc)}
+header:after{inset:15% 8%;border:1px solid #dce7f7;border-radius:34px;box-shadow:inset 0 0 0 8px #fff}
+header small,section small{color:#2864e8;font-family:ui-rounded,system-ui,sans-serif;letter-spacing:.13em;font-weight:800}
+h1{font-weight:850;letter-spacing:-.075em;color:#17243a}
+h1 em{font-weight:850;font-style:normal;color:#2864e8}
+p{color:#64748b}
+.down{background:#fff;border:1px solid #cbd7e8;color:#2864e8;box-shadow:0 4px 0 #e3eaf4;border-radius:15px}
+i{opacity:.8;filter:none;border-radius:8px;background:linear-gradient(145deg,#fff,#dbe8ff);box-shadow:inset 0 3px 0 #fff,0 6px 0 #b8c9e8,0 12px 25px #5274aa20}
+i:after{content:'';position:absolute;inset:12% 25% auto;width:50%;aspect-ratio:1;border-radius:5px;background:linear-gradient(145deg,#fff,#c8d9f5);box-shadow:0 2px 3px #7892bb55;transform:none}
+main{padding:110px 0}
+h2{color:#17243a;font-weight:850;letter-spacing:-.07em}
+section{min-height:400px;border:1px solid #d8e2f0;border-radius:22px;background-color:#fff;background-image:radial-gradient(circle at 34px 18px,#edf3fc 0 8px,#d8e3f2 8.5px 10px,transparent 10.5px),radial-gradient(circle at 84px 18px,#edf3fc 0 8px,#d8e3f2 8.5px 10px,transparent 10.5px),linear-gradient(145deg,#fff,#f8fbff);background-size:100px 34px,100px 34px,auto;background-repeat:repeat-x,no-repeat,no-repeat;background-position:0 0,0 0,0 0;color:#17243a;padding:7%;box-shadow:0 5px 0 #e2e9f3,0 16px 35px #506d9814}
+section:before{display:none}
+section div{max-width:56%}
+h3{font-weight:850;color:#17243a;letter-spacing:-.065em}
+section p{color:#64748b}
+section a{background:#2864e8;color:#fff;border-radius:12px;box-shadow:0 4px 0 #1746ad;font-weight:750}
+section a:hover{background:#4b7df0;transform:translateY(-1px)}
+.maintenance{background:#eef3fb;color:#41536d;border:1px solid #cbd8e9;box-shadow:0 3px 0 #dce5f1}
+.maintenance-note{color:#718096}
+#anton{background-color:#fff;background-image:radial-gradient(circle at 34px 18px,#edf3fc 0 8px,#d8e3f2 8.5px 10px,transparent 10.5px),linear-gradient(145deg,#fff,#f4f8ff);background-size:100px 34px,auto;color:#17243a}
+.personal{background-color:#fff;background-image:radial-gradient(circle at 34px 18px,#edf3fc 0 8px,#d8e3f2 8.5px 10px,transparent 10.5px),linear-gradient(145deg,#fff,#f5f9ff)}
+.music{background-color:#fff;background-image:radial-gradient(circle at 34px 18px,#edf3fc 0 8px,#d8e3f2 8.5px 10px,transparent 10.5px),linear-gradient(145deg,#fff,#f7faff)}
+.bars b{background:linear-gradient(to top,#2864e8,#8bc8ff);border-radius:5px;box-shadow:0 3px 0 #c6d6ef}
+footer{background:#fff;color:#617189;border-top:1px solid #e1e8f2}
+footer a{color:#33445c}
+main>section:after{box-shadow:0 5px 0 #e2e9f3,0 16px 35px #506d9814}
+@media(max-width:700px){
+ nav{background:#ffffffed;padding:17px 5%}
+ .social{box-shadow:0 2px 0 #e3eaf4}
+ header{min-height:560px}
+ header:after{inset:17% 4%;border-radius:22px;box-shadow:inset 0 0 0 5px #fff}
+ header h1{font-size:clamp(55px,14vw,82px);line-height:1.04}
+ header p{font-size:17px;width:min(82%,340px)}
+ main{padding:78px 0}
+ main>section{padding:36px 24px;border-radius:18px;gap:25px;background-size:100px 30px,auto}
+ main>section div{max-width:100%}
+ main>section h3{font-size:clamp(36px,9vw,54px)}
+ main>section p{font-size:16px}
+ main>section svg{width:min(52%,165px)}
+ main>section .bars{width:100%;height:90px}
+}
 </style>
 <nav><a href="#inicio"><strong>DD<span>.</span></strong></a><div><a href="#proyectos">Proyectos</a><a href="#sobre">Sobre mí</a></div><a class="social" href="https://www.instagram.com/daniel.18__/">Instagram ↗</a></nav>
 <header id="inicio"><article><small>Hola, soy</small><h1>Daniel <em>Declara</em></h1><p>Me gusta crear páginas web y experimentar con la inteligencia artificial.</p></article><a class="down" href="#proyectos" aria-label="Ver proyectos">↓</a></header>
