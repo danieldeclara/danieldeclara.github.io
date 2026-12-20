@@ -7,6 +7,48 @@ i{position:absolute;width:var(--w);aspect-ratio:1;left:var(--x);top:var(--y);tra
 main{width:min(1120px,90%);margin:auto;padding:12vh 0}h2{font-size:clamp(49px,7vw,100px);letter-spacing:-.075em;margin-bottom:50px}section{border-radius:36px;min-height:480px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;padding:7%;margin-bottom:30px;background:#101522;color:white;position:relative}section div{max-width:52%;z-index:1}h3{font-size:clamp(40px,5vw,76px);letter-spacing:-.065em;line-height:1;margin:24px 0}section p{color:inherit;opacity:.82;font-size:20px}section a{display:inline-block;margin-top:30px;padding:15px 23px;border-radius:40px;background:white;color:#101522}svg{width:37%;transform:translateY(var(--lift,0px))}#anton{background:#e5eaff;color:#182457}#sobre{margin-top:15vh}.personal{background:#2455ed;min-height:380px}.music{background:#091a17;min-height:340px}.bars{display:flex;align-items:center;gap:5px;width:40%;height:200px}.bars b{background:#49ed94;flex:1;border-radius:10px;animation:pulse 1s infinite alternate}@keyframes pulse{to{transform:scaleY(.35)}}footer{background:white}
 @media(max-width:700px){nav{font-size:13px;padding:20px 5%}nav div{gap:15px}.social{padding:9px}h1{font-size:19vw;line-height:.96}em{display:block}header p{width:80%}i{width:calc(var(--w)*1.6)}section{flex-direction:column;padding:36px 26px;gap:32px;align-items:start}section div{max-width:100%}svg,.bars{align-self:center;width:68%}section p{font-size:18px}footer{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* Recorrido cilíndrico 3D */
+nav{position:fixed;top:0;left:0;right:0;width:100%;z-index:20;background:linear-gradient(#f7f9ffed,transparent)}
+#journey{position:relative;height:530vh}
+#journey .journey-stage{height:100svh;min-height:570px;position:sticky;top:0;display:grid;place-items:center;overflow:hidden;perspective:1200px;perspective-origin:50% 48%;background:radial-gradient(ellipse at center,#fff 8%,#f6f9ff 55%,#e0eaff)}
+#journey .cylinder{position:relative;width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
+#journey .face{position:absolute;left:50%;top:50%;width:min(76vw,760px);height:min(68svh,590px);min-height:410px;transform-style:preserve-3d;backface-visibility:hidden;display:flex;align-items:center;justify-content:center}
+#journey .face:nth-child(1){text-align:center}
+#journey .face:nth-child(1) article{transform:none;width:100%;padding:20px}
+#journey .face:nth-child(1) h1{font-size:clamp(64px,9vw,125px)}
+#journey .face .face-content{width:100%;max-height:100%;overflow:auto;scrollbar-width:thin}
+#journey .face section{width:100%;min-height:410px;height:100%;margin:0;padding:7%;border-radius:36px}
+#journey .face .face-heading{font-size:clamp(42px,6vw,76px);letter-spacing:-.075em;margin:0 0 20px 4px}
+#journey .face .face-content>section{min-height:360px}
+#journey .face .face-content:has(.face-heading) section{min-height:350px}
+#journey .face .face-content>section.personal{min-height:390px}
+#journey .face .face-content>section.music{min-height:350px}
+#journey .face .maintenance{margin-top:24px}
+#journey .face .maintenance-note{font-size:14px}
+#journey .journey-orbit{position:absolute;inset:0;pointer-events:none;transform-style:preserve-3d}
+#journey .journey-orbit i{animation:float 7s ease-in-out infinite alternate}
+#journey .journey-caption{position:absolute;bottom:25px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#8290a4;z-index:4}
+#journey .journey-progress{position:absolute;bottom:0;left:0;right:0;height:3px;background:#dfe8f8;z-index:5}
+#journey .journey-progress span{display:block;width:0;height:100%;background:#245aff}
+#journey .journey-counter{position:absolute;bottom:48px;right:6%;font-size:11px;color:#8290a4;z-index:4}
+footer{position:relative;z-index:6}
+@media(max-width:700px){
+ #journey{height:530vh}
+ #journey .face{width:86vw;height:66svh;min-height:390px}
+ #journey .face section{padding:30px 24px;min-height:390px;gap:22px}
+ #journey .face .face-content>section{min-height:390px}
+ #journey .face .face-content>section.personal{min-height:390px}
+ #journey .face .face-heading{font-size:43px;margin-bottom:16px}
+ #journey .face .face-content:has(.face-heading) section{min-height:330px}
+ #journey .journey-counter{right:5%;bottom:47px}
+ nav div{gap:13px}
+}
+@media(prefers-reduced-motion:reduce){
+ #journey .cylinder{will-change:auto}
+ #journey .journey-orbit i{animation:none}
+}
+
 </style>
 <nav><a href="#inicio"><strong>DD<span>.</span></strong></a><div><a href="#proyectos">Proyectos</a><a href="#sobre">Sobre mí</a></div><a class="social" href="https://www.instagram.com/daniel.18__/">Instagram ↗</a></nav>
 <header id="inicio"><article><small>Hola, soy</small><h1>Daniel <em>Declara</em></h1><p>Me gusta crear páginas web y experimentar con la inteligencia artificial.</p></article><a class="down" href="#proyectos" aria-label="Ver proyectos">↓</a></header>
@@ -18,9 +60,48 @@ main{width:min(1120px,90%);margin:auto;padding:12vh 0}h2{font-size:clamp(49px,7v
 <section class="music"><div><small>Mi música</small><h3>Lo que escucho</h3><a href="https://open.spotify.com/playlist/7bQluVBEXPVQ6khySbpMbn">Mi lista en Spotify ↗</a></div><aside class="bars" aria-hidden="true"></aside></section></main>
 <footer><a href="#inicio">Daniel Declara ↑</a><a href="https://www.instagram.com/daniel.18__/">@daniel.18__ ↗</a></footer>
 <script>
-const hero=document.querySelector('header'),bubbles=[[10,16,10],[70,13,5],[89,29,19],[-9,55,22],[22,78,5],[75,72,13],[58,88,2.4]].map(([x,y,w],j)=>{let b=document.createElement('i');b.style.cssText='--x:'+x+'%;--y:'+y+'%;--w:'+w+'vw;--d:-'+j+'s';hero.append(b);return b})
-for(let j=0;j<39;j++)document.querySelector('.bars').insertAdjacentHTML('beforeend','<b style="height:'+(20+75*Math.sin(j*1.72)**2)+'%;animation-delay:-'+j*.13+'s"></b>')
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-function move(){hero.style.setProperty('--shift',scrollY*.23+'px');bubbles.forEach((b,j)=>b.style.setProperty('--dy',-scrollY*(.15+j*.09)+'px'));document.querySelectorAll('section').forEach(s=>{let t=s.getBoundingClientRect();s.style.setProperty('--lift',Math.max(-30,Math.min(30,(t.top+t.height/2-innerHeight/2)*.12))+'px')})}
-addEventListener('scroll',move,{passive:true});move()}
+(()=>{
+ const header=document.querySelector('header'),main=document.querySelector('main');
+ if(!header||!main)return;
+ const hero=header.querySelector('article');
+ const projectsHeading=main.querySelector('#proyectos');
+ const sections=[...main.querySelectorAll('section')];
+ const aboutHeading=main.querySelector('#sobre');
+ const journey=document.createElement('div');journey.id='journey';
+ const stage=document.createElement('div');stage.className='journey-stage';
+ const cylinder=document.createElement('div');cylinder.className='cylinder';
+ const face=(node,index)=>{const f=document.createElement('div');f.className='face';f.style.transform='translate(-50%,-50%) rotateY('+(index*72)+'deg) translateZ(var(--cylinder-radius,560px))';f.append(node);cylinder.append(f);};
+ const wrap=(heading,section)=>{const box=document.createElement('div');box.className='face-content';if(heading){heading.className='face-heading';box.append(heading)}box.append(section);return box};
+ face(hero,0);
+ face(wrap(projectsHeading,sections[0]),1);
+ face(sections[1],2);
+ face(wrap(aboutHeading,sections[2]),3);
+ face(sections[3],4);
+ stage.append(cylinder);
+ const orbit=document.createElement('div');orbit.className='journey-orbit';
+ [...header.querySelectorAll(':scope > i')].forEach(b=>orbit.append(b));
+ stage.append(orbit);
+ const caption=document.createElement('div');caption.className='journey-caption';caption.textContent='Desliza para girar y descubrir';
+ const counter=document.createElement('div');counter.className='journey-counter';counter.textContent='01 / 05 · Inicio';
+ const bar=document.createElement('div');bar.className='journey-progress';bar.innerHTML='<span></span>';
+ stage.append(caption,counter,bar);journey.append(stage);
+ header.replaceWith(journey);main.remove();
+ const labels=['Inicio','Gasolex','San Antón','La Casina','Música'];
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const radius=()=>innerWidth<700?Math.max(300,innerWidth*.92):Math.min(610,innerWidth*.43);
+ function resize(){journey.style.setProperty('--cylinder-radius',radius()+'px');}
+ function update(){
+  const rect=journey.getBoundingClientRect(),max=journey.offsetHeight-innerHeight;
+  const amount=Math.max(0,Math.min(1,-rect.top/max));
+  const rotation=amount*288;
+  cylinder.style.transform='rotateY('+(-rotation)+'deg)';
+  const idx=Math.min(4,Math.round(amount*4));
+  counter.textContent=String(idx+1).padStart(2,'0')+' / 05 · '+labels[idx];
+  bar.firstElementChild.style.width=(amount*100)+'%';
+ }
+ addEventListener('resize',()=>{resize();update()},{passive:true});
+ addEventListener('scroll',update,{passive:true});
+ resize();update();
+ if(reduced){journey.style.height='auto';stage.style.position='relative';stage.style.height='auto';stage.style.minHeight='0';cylinder.style.transform='none';cylinder.style.display='flex';cylinder.style.flexDirection='column';cylinder.style.gap='24px';cylinder.querySelectorAll('.face').forEach(f=>{f.style.position='relative';f.style.left='auto';f.style.top='auto';f.style.transform='none';f.style.width='90%';f.style.height='auto';f.style.minHeight='0';f.style.margin='35px auto'});orbit.style.display='none';caption.style.display='none';counter.style.display='none';bar.style.display='none';}
+})();
 </script></html>
