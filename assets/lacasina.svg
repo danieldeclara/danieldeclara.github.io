@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<circle cx="150" cy="150" r="146" fill="#050505"/>
+<text x="150" y="72" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1">LA CASINA</text>
+<path fill="#fff" d="M75 99h31v112h91v27H75z"/>
+<path fill="#fff" d="M224 100h-49c-45 0-73 31-73 74s28 73 73 73h49v-28h-47c-29 0-44-17-44-45s15-46 44-46h47z"/>
+</svg>
