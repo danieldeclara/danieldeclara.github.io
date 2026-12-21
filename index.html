@@ -152,6 +152,60 @@ main>section:after{box-shadow:0 5px 0 #e2e9f3,0 16px 35px #506d9814}
  main>section svg{width:min(52%,165px)}
  main>section .bars{width:100%;height:90px}
 }
+
+/* Retoques discretos: relieve, interacción y proporciones */
+main>section{
+  box-shadow:0 4px 0 #e2e9f3,0 12px 28px #506d9812;
+  transition:opacity .75s ease,transform .35s ease,box-shadow .35s ease;
+}
+section a,.social,.down{
+  transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease;
+}
+section a:hover,.social:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 0 #dce5f1;
+}
+section a:active,.social:active{
+  transform:translateY(1px);
+  box-shadow:0 2px 0 #dce5f1;
+}
+a:focus-visible{
+  outline:3px solid #78a7ff;
+  outline-offset:4px;
+}
+@media (hover:hover) and (pointer:fine){
+  main>section.is-visible:hover{
+    transform:translateY(-4px) scale(1.005);
+    box-shadow:0 7px 0 #dce5f1,0 22px 38px #506d9820;
+  }
+}
+@media(max-width:700px){
+  main>section{
+    width:100%;
+    min-width:0;
+    overflow:hidden;
+    padding:30px 22px;
+    gap:22px;
+  }
+  main>section svg{
+    max-width:150px;
+    max-height:150px;
+  }
+  main>section .bars{
+    max-width:100%;
+    overflow:hidden;
+  }
+  section a{
+    min-height:44px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  main>section,section a,.social,.down{transition:none!important}
+}
+
 </style>
 <nav><a href="#inicio"><strong>DD<span>.</span></strong></a><div><a href="#proyectos">Proyectos</a><a href="#sobre">Sobre mí</a></div><a class="social" href="https://www.instagram.com/daniel.18__/">Instagram ↗</a></nav>
 <header id="inicio"><article><small>Hola, soy</small><h1>Daniel <em>Declara</em></h1><p>Me gusta crear páginas web y experimentar con la inteligencia artificial.</p></article><a class="down" href="#proyectos" aria-label="Ver proyectos">↓</a></header>
