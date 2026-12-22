@@ -220,19 +220,20 @@ body:after{
   content:"";
   position:fixed;
   inset:-180px -20px 0;
-  z-index:20;
+  z-index:90;
   pointer-events:none;
-  opacity:.88;
+  opacity:.95;
   background-image:
-    radial-gradient(3px 3px at 22px 35px,#fff 98%,transparent),
-    radial-gradient(2px 2px at 80px 110px,#d8eaff 98%,transparent),
-    radial-gradient(4px 4px at 145px 75px,#fff 98%,transparent),
-    radial-gradient(2px 2px at 190px 155px,#c7ddfa 98%,transparent),
-    radial-gradient(3px 3px at 260px 45px,#fff 98%,transparent),
-    radial-gradient(2px 2px at 315px 130px,#d8eaff 98%,transparent),
-    radial-gradient(4px 4px at 365px 95px,#fff 98%,transparent);
+    radial-gradient(4px 4px at 22px 35px,#fff 92%,#a9c7e9 100%,transparent),
+    radial-gradient(3px 3px at 80px 110px,#d7eaff 92%,#8fb2dc 100%,transparent),
+    radial-gradient(6px 6px at 145px 75px,#fff 92%,#b5cce7 100%,transparent),
+    radial-gradient(3px 3px at 190px 155px,#c7ddfa 92%,#91b3da 100%,transparent),
+    radial-gradient(4px 4px at 260px 45px,#fff 92%,#a9c7e9 100%,transparent),
+    radial-gradient(3px 3px at 315px 130px,#d8eaff 92%,#8aaed8 100%,transparent),
+    radial-gradient(5px 5px at 365px 95px,#fff 92%,#a9c7e9 100%,transparent);
   background-size:390px 210px;
-  animation:christmas-heavy-snow 7s linear infinite;
+  filter:drop-shadow(0 2px 2px #527ba655);
+  animation:christmas-heavy-snow 5.5s linear infinite;
 }
 @keyframes christmas-heavy-snow{
   from{transform:translate3d(0,-120px,0)}
@@ -241,21 +242,21 @@ body:after{
 body:before{
   content:"";
   position:fixed;
-  z-index:21;
+  z-index:91;
   pointer-events:none;
   left:-4%;
   bottom:-28px;
   width:108%;
-  height:105px;
+  height:125px;
   background:
-    radial-gradient(ellipse at 7% 25%,#fff 0 54px,transparent 56px),
-    radial-gradient(ellipse at 22% 55%,#fff 0 75px,transparent 77px),
-    radial-gradient(ellipse at 43% 38%,#fff 0 64px,transparent 66px),
-    radial-gradient(ellipse at 65% 54%,#fff 0 83px,transparent 85px),
-    radial-gradient(ellipse at 88% 30%,#fff 0 68px,transparent 70px),
-    linear-gradient(#fff,#f3f8ff);
-  filter:drop-shadow(0 -5px 8px #9db9d533);
-  border-top:1px solid #dceaff;
+    radial-gradient(ellipse at 7% 25%,#fff 0 54px,#dceaff 56px,transparent 61px),
+    radial-gradient(ellipse at 22% 55%,#fff 0 75px,#dceaff 77px,transparent 83px),
+    radial-gradient(ellipse at 43% 38%,#fff 0 64px,#dceaff 66px,transparent 72px),
+    radial-gradient(ellipse at 65% 54%,#fff 0 83px,#dceaff 85px,transparent 91px),
+    radial-gradient(ellipse at 88% 30%,#fff 0 68px,#dceaff 70px,transparent 76px),
+    linear-gradient(#fff,#eaf3ff);
+  filter:drop-shadow(0 -7px 12px #7396c966);
+  border-top:2px solid #c5dcf6;
 }
 nav{
   border-bottom:3px solid transparent;
